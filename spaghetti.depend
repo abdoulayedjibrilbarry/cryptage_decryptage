@@ -1,0 +1,44 @@
+# depslib dependency file v1.0
+1762333030 source:c:\users\hp\desktop\elective\spaghetti\icipher.cpp
+
+1762335303 source:c:\users\hp\desktop\elective\spaghetti\xorcipher.cpp
+	"XorCipher.h"
+
+1762334303 source:c:\users\hp\desktop\elective\spaghetti\caesarcipher.cpp
+	"CaesarCipher.h"
+	<cctype>
+
+1762335012 c:\users\hp\desktop\elective\spaghetti\caesarcipher.h
+	"ICipher.h"
+
+1762334359 c:\users\hp\desktop\elective\spaghetti\icipher.h
+	<string>
+
+1762335396 source:c:\users\hp\desktop\elective\spaghetti\combinedcipher.cpp
+	"CombinedCipher.h"
+
+1762335304 c:\users\hp\desktop\elective\spaghetti\xorcipher.h
+	"ICipher.h"
+
+1762334303 source:c:\users\hp\desktop\elective\spaghetti\fileprocessor.cpp
+	"FileProcessor.h"
+	<fstream>
+	<iostream>
+
+1762335012 c:\users\hp\desktop\elective\spaghetti\fileprocessor.h
+	<string>
+	"ICipher.h"
+
+1762334303 source:c:\users\hp\desktop\elective\spaghetti\main.cpp
+	<iostream>
+	<memory>
+	"CaesarCipher.h"
+	"XorCipher.h"
+	"CombinedCipher.h"
+	"FileProcessor.h"
+
+1762335012 c:\users\hp\desktop\elective\spaghetti\combinedcipher.h
+	"ICipher.h"
+	"CaesarCipher.h"
+	"XorCipher.h"
+
